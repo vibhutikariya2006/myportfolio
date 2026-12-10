@@ -13,7 +13,7 @@ const education = [
     type: "DEGREE",
     title: "Bachelor of Computer Applications (BCA)",
     institution: "Manipal University Jaipur",
-    duration: "Expected Graduation: 2028",
+    // duration: "Expected Graduation: 2028",
     description:
       "Currently pursuing undergraduate studies in computer applications, programming and software development.",
   },
